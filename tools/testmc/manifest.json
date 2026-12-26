@@ -8,6 +8,7 @@
 		"$(MODULES)/data/base64",
 		"$(MODULES)/data/crc",
 		"$(MODULES)/data/hex",
+		"$(MODULES)/data/logical",
 		"$(MODULES)/data/qrcode",
 		"$(MODULES)/data/text/decoder",
 		"$(MODULES)/data/text/encoder",
@@ -38,6 +39,8 @@
 		"$(COMMODETTO)/manifest_parsebmf.json"
 	],
 	"modules": {
+		"embedded:network/http/client": "$(EMBEDDED)/network/http/client/httpclient",
+		"embedded:network/websocket/client": "$(EMBEDDED)/network/ws/client/websocketclient",
 		"*": [
 			"./testworker",
 			"./testsharedworker",
